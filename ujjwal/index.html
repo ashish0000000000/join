@@ -38,7 +38,7 @@ Sab Log TeleNest App Par Shift Ho Jao...👆</p><a class="btn" id="join" href="h
 var X="https://track.telerahul.site/x/ujjwal",V="https://track.telerahul.site/v/ujjwal",busy=0,ua=navigator.userAgent,android=/Android/i.test(ua),mobile=android||/iPhone|iPad|iPod/i.test(ua);
 function ck(n){var m=document.cookie.match('(?:^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[1]):''}
 function withAd(u){u=new URL(u);new URLSearchParams(location.search).forEach(function(v,k){u.searchParams.set(k,v)});
-var p=ck('_fbp'),c=ck('_fbc');if(p)u.searchParams.set('fbp',p);if(c)u.searchParams.set('fbc',c);return u}
+var p=ck('_fbp'),c=ck('_fbc');if(p)u.searchParams.set('fbp',p);if(c)u.searchParams.set('fbc',c);u.searchParams.set('pu',location.origin+location.pathname);return u}
 try{new Image().src=withAd(V).toString()}catch(e){}
 function open(inv){
   var hash=inv.split('/+')[1]||inv.split('joinchat/')[1]||'';
