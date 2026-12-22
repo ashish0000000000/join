@@ -47,9 +47,7 @@ function open(inv){
   function away(){gone=1}
   document.addEventListener('visibilitychange',function(){if(document.hidden)away()});
   window.addEventListener('pagehide',away);if(!mobile)window.addEventListener('blur',away);
-  if(android){location.href='intent://join?invite='+hash+'#Intent;scheme=tg;S.browser_fallback_url='+encodeURIComponent(web)+';end';return}
-  location.href=app;
-  setTimeout(function(){if(!gone&&!document.hidden)location.href=web},mobile?1600:2500);
+  location.href=web;  // the Telegram link (t.me): Telegram's own page, which opens the app from there
 }
 function go(){
   if(busy)return;busy=1;setTimeout(function(){busy=0},3000);
